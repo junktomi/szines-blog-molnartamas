@@ -40,8 +40,10 @@ document.addEventListener("DOMContentLoaded", () => {
         )
 
         lista.push(bejegyzes)
-        console.log(lista)
 
+        titleInput.value = "";
+        contentInput.value = "";
+        colorInput.value = "";
       }
       catch (ex) {
       if (ex instanceof Error) {
